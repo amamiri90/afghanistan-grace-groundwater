@@ -1,0 +1,95 @@
+Input files of the Afghanistan groundwater study: sources, terms and citations
+Prepared December 2026. GRACE grids are cut to 22-47 N, 42-82 E and stored to 0.1 mm of water.
+Please cite the original providers as well as this package. "Terms" is what the provider states; where it states no licence, this is said.
+
+
+GRACE AND GRACE-FO, folder grace/
+
+GSFC_afghanistan.nc    NASA GSFC mascons RL06v2.0, half degree. https://earth.gsfc.nasa.gov/geo/data/grace-mascons
+                       Loomis et al. (2019), J. Geod., doi:10.1007/s00190-019-01252-y
+                       Terms: NASA data, free to use with citation.
+CSR_afghanistan.nc     CSR mascons RL06.3, all corrections, quarter degree. https://www2.csr.utexas.edu/grace/RL06_mascons.html
+                       Save et al. (2016), J. Geophys. Res. Solid Earth, doi:10.1002/2016JB013007, and
+                       Save (2020), CSR GRACE and GRACE-FO RL06 Mascon Solutions v02, doi:10.15781/cgq9-nh24
+                       Terms: the page asks for both citations and names no licence.
+JPL_afghanistan.nc     NASA JPL mascons RL06.3Mv04 with the CRI filter, half degree grid (3 degree mascons), no gain factors.
+                       doi:10.5067/TEMSC-3JC634; Watkins et al. (2015), J. Geophys. Res. Solid Earth, doi:10.1002/2014JB011547
+                       Terms: NASA data, free to use with citation.
+COST-G_afghanistan.nc  COST-G GravIS RL02 terrestrial water storage and leakage, 1 degree. doi:10.5880/COST-G.GRAVIS_02_L3_TWS
+GFZ_afghanistan.nc     GFZ GravIS RL06 terrestrial water storage and leakage, 1 degree. doi:10.5880/GFZ.GRAVIS_06_L3_TWS
+                       Both: Dahle et al. (2025), Earth Syst. Sci. Data, doi:10.5194/essd-17-611-2025. Terms: CC BY 4.0.
+
+
+LAND-SURFACE MODELS
+
+gldas_basin_components_anomaly_mm.csv
+    Soil, snow and canopy water of GLDAS-2.1, monthly, basin means, departures from the 2004-2009 mean. NASA GES DISC.
+    Noah 0.25 degree (doi:10.5067/SXAVCZFAQLNO), VIC 1 degree (doi:10.5067/VWTH7S6218SG), CLSM 1 degree (doi:10.5067/FOUXNLXFAZNY).
+    Rodell et al. (2004), Bull. Am. Meteorol. Soc., doi:10.1175/BAMS-85-3-381. Terms: NASA data, free to use with citation.
+gldas_clsm_layers_basin_mm.csv
+    Root zone, full profile, snow and canopy water of the CLSM files above, basin means in mm.
+afghanistan_basin_storage_gee.csv
+    Basin means made in Google Earth Engine (Gorelick et al., 2017, doi:10.1016/j.rse.2017.06.031) with earth_engine_basin_means.js;
+    mm of water, April 2002 to September 2026.
+    FLDAS    FLDAS Noah monthly, 0.1 degree. McNally (2018), doi:10.5067/5NHC22T9375G; McNally et al. (2017), doi:10.1038/sdata.2017.12
+             Terms: NASA data, free to use with citation.
+    ERA5L    ERA5-Land monthly, 0.1 degree. Munoz Sabater (2019), doi:10.24381/cds.68d2bb30; Munoz-Sabater et al. (2021),
+             doi:10.5194/essd-13-4349-2021. Terms: CC BY 4.0. Contains modified Copernicus Climate Change Service information (2026).
+             Neither the European Commission nor ECMWF is responsible for any use that may be made of it.
+    GLDAS22  GLDAS-2.2 CLSM with GRACE assimilation, not used in the paper's results. doi:10.5067/TXBMLX370XX8
+era5_deep_soil_2002_2026_basin_mm.csv, era5_soil_snow_since_2015_basin_mm.csv
+    ERA5 soil water (1.00-2.89 m; 0-1 m) and snow, mean of noon on the 8th and 23rd of each month, from the ARCO-ERA5 copy on Google Cloud.
+    Hersbach et al. (2020), doi:10.1002/qj.3803. Terms: as ERA5-Land. Used for one check only: the deep layer jumps in 2010 and 2015.
+
+
+GLACIERS
+
+glacier_mass_change_Gt_quarter_degree.csv
+    WGMS annual mass change of every glacier (amce), summed per 0.25 degree cell, hydrological years 2002-2024. doi:10.5904/wgms-amce-2025-02b
+    Dussaillant et al. (2025), Earth Syst. Sci. Data, doi:10.5194/essd-17-1977-2025
+    Terms: free for scientific and educational use, with acknowledgement of the WGMS and the investigators.
+
+
+RAINFALL
+
+chirps_v3_basin_rainfall_mm.csv
+    CHIRPS v3.0 monthly rainfall, Climate Hazards Center, UC Santa Barbara. https://www.chc.ucsb.edu/data/chirps3, doi:10.15780/G2JQ0P
+    Funk et al. (2026), Sci. Data, doi:10.1038/s41597-026-07096-4. Terms: CC BY 4.0.
+    Afghan gauges in it: over 50 in 2004-2007 and 2011-2012, about 10-20 in 2013-2020, almost none in 2021, up to 15 in 2022 and early
+    2023, almost none since.
+rainfall_gpcp_gpcc_basin_mm.csv
+    GPCP v2.3 monthly, 2.5 degree, NOAA PSL. https://psl.noaa.gov/data/gridded/data.gpcp.html; Adler et al. (2018), doi:10.3390/atmos9040138
+    GPCC Monitoring Product v2022, 1 degree, gauges only, with its number of gauges in Afghanistan. Deutscher Wetterdienst,
+    doi:10.5676/DWD_GPCC/MP_M_V2022_100. Terms: both free to use with citation.
+
+
+WELLS AND LAND SUBSIDENCE
+
+dacaar_wells_first_last_level.csv
+    214 wells of the Danish Committee for Aid to Afghan Refugees (DACAAR) in eleven provinces, first and last water level, from the tables of
+    Kohistani and Mohammadi (2023), Groundwater Analysis Report in Eleven Provinces of Afghanistan, funded by UNICEF:
+    https://gw4a.acaciadata.com/media/Afghanistan/Groundwater%20resources/Groundwater_analysis_report_in_11_provinces_of_Afghanistan.pdf
+    Coordinates, well depth and the dated last reading (columns portal_*) come from the public map service of the Groundwater for
+    Afghanistan portal, layer GWM_Wells_DACAAR (UNICEF and Acacia Water, https://gw4a.acaciadata.com).
+    The first level of the portal is wrong for many wells, so the report's value is used throughout.
+    Column "used" is True for the 167 wells with at least five years between the two readings and consistent entries; "note" says why others
+    are left out. Every row was checked: last level minus first level equals the difference that the report prints, to 1 cm.
+dacaar_hydrographs_read_from_report.csv
+    1,154 readings of 14 wells, read from the vector graphics of the hydrographs in the same report. The axis gives the order of the readings
+    and dated labels every 6 or 12 readings, so dates are good to about two weeks and levels to about 0.1 m.
+    Terms: public report and portal; the monthly records themselves are not public. Ask DACAAR for them.
+kabul_wells_usgs_2004_2013.csv
+    Taher et al. (2014), USGS Open-File Report 2013-1296, doi:10.3133/ofr20131296, static readings, monthly means. Terms: public domain.
+kabul_wells_ministry_2013_2022.csv, kabul_wells_ministry_total_drop.csv, insar_subsidence_by_basin.csv
+    Kakar et al. (2024), GFZ Data Services, doi:10.5880/GFZ.1.2.2024.001, summed per basin for this study. Terms: CC BY 4.0.
+
+
+BASINS AND AQUIFERS
+
+afghanistan_five_basins.geojson
+    HydroATLAS sub-basins (Linke et al., 2019, doi:10.1038/s41597-019-0300-6; CC BY 4.0), cut at the national border of the COD-AB
+    administrative boundaries (AGCHO and OCHA, https://data.humdata.org/dataset/cod-ab-afg; CC BY-IGO).
+    Map lines delineate study areas and do not necessarily depict accepted national boundaries.
+alluvium_area_by_basin.csv
+    Area of Quaternary alluvium per basin (map units Q1a, Q2a, Q3a, Q34a, Q34ac and Q4a) in the geological map of Doebrich et al. (2006),
+    USGS Open-File Report 2006-1038, doi:10.3133/ofr20061038, layer Lithology of the portal above. Terms: public domain.

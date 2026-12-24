@@ -1,0 +1,215 @@
+gwm_id,province,district_and_village,basin,lat,lon,well_depth_m,first_year,last_year,first_level_m,last_level_m,fall_m,used,note,portal_first_date,portal_min_level_m,portal_max_level_m,portal_last_level_m,portal_last_date
+38,Kandahar,Kandahar Loya Wialah,Helmand,31.63269,65.7147,41.0,2005,2022,37.22,36.7,-0.52,True,,2005-04-06,34.98,39.85,36.6,2023-01-02
+39,Kandahar,Panjwai House I Madad,Helmand,31.56131,65.3023,46.0,2005,2022,27.44,45.35,17.91,True,,2001-11-22,27.04,45.5,45.3,2023-01-01
+46,Herat,Gozara Tezan,Harirud-Murghab,34.22767,62.06575,30.0,2005,2022,3.7,12.8,9.1,True,,2005-07-07,3.11,15.31,12.0,2023-03-13
+49,Herat,Obe Daryaban,Harirud-Murghab,34.37133,63.17351,18.0,2017,2022,7.52,15.8,8.28,True,,2017-08-06,7.52,17.5,17.5,2023-03-11
+50,Herat,Karukh Qala e sharbat,Harirud-Murghab,34.51619,62.64063,45.0,2017,2022,36.0,37.5,1.5,True,,2017-09-15,36.21,38.35,37.45,2023-03-23
+51,Herat,Kohsan Kamisary,Harirud-Murghab,34.66615,61.09056,29.8,2005,2022,12.25,20.45,8.2,True,,2005-05-31,12.25,21.0,20.9,2023-03-14
+52,Herat,Ghurian Center,Harirud-Murghab,34.35254,61.50554,27.5,2005,2022,7.2,12.3,5.1,True,,2005-07-12,6.19,12.55,12.18,2023-03-15
+57,Herat,Ghurian Shah bash,Harirud-Murghab,34.49517,61.39019,40.0,2017,2022,7.5,9.45,1.95,True,,2017-09-17,7.26,10.9,9.48,2023-03-14
+58,Herat,Herat Ten area,Harirud-Murghab,34.33591,62.18866,22.0,2017,2022,12.75,14.3,1.55,True,,2017-09-19,10.81,15.12,12.86,2023-03-01
+59,Herat,Koshk-e-Naw Torghondi,Harirud-Murghab,35.24329,62.28026,30.0,2017,2022,9.6,10.1,0.5,True,,2017-08-14,9.04,12.37,10.2,2023-03-29
+60,Herat,Enjil Kahdistan,Harirud-Murghab,34.3426,62.30587,30.0,2005,2022,6.15,16.6,10.45,True,,2005-07-10,5.84,19.65,15.35,2023-03-12
+68,Herat,Koshk-e-Naw Rabat Sangi,Harirud-Murghab,34.79738,62.1346,30.0,2005,2022,15.25,15.55,0.3,True,,2005-07-10,9.48,18.19,15.75,2023-03-29
+69,Herat,Gozara Kurte Sofla,Harirud-Murghab,34.22834,62.31138,35.0,2017,2022,24.0,25.5,1.5,False,first level outside the range in the portal,2017-10-26,24.68,26.93,26.4,2023-02-25
+73,Herat,Pashtun Zarghun Salimi,Harirud-Murghab,34.25212,62.49703,30.0,2005,2022,6.16,7.35,1.19,True,,2005-06-29,6.16,8.65,7.55,2023-02-25
+76,Herat,Gozara Nishin,Harirud-Murghab,34.22889,62.37234,35.0,2017,2022,21.0,21.5,0.5,True,,2017-10-25,21.1,22.3,21.65,2023-02-25
+77,Herat,Pashtun Zarghun Marwa 2,Harirud-Murghab,,,,2005,2022,11.28,14.25,2.97,True,,,,,,
+78,Badghis,Muqur Cheshma Duzak,Harirud-Murghab,35.08931,63.08898,40.0,2017,2022,8.82,9.8,0.98,True,,2017-10-17,7.14,9.8,8.2,2023-02-21
+80,Badghis,Muqur Center,Harirud-Murghab,35.08096,63.27727,40.0,2017,2022,11.2,14.0,2.8,True,,2017-10-19,11.1,13.94,13.5,2023-02-20
+81,Badghis,Qala-iNaw Arbab abdul hay,Harirud-Murghab,35.02755,63.13549,20.0,2017,2022,8.8,14.0,5.2,True,,2017-10-21,8.1,14.4,13.2,2023-02-21
+82,Herat,Koshk-e-Naw Karez-e-Kar,Harirud-Murghab,35.00113,62.10883,60.0,2017,2022,39.82,39.9,0.08,True,,2017-10-09,39.1,40.88,39.1,2023-02-28
+83,Herat,Shindand Khaje Huryan,Helmand,33.50159,62.26262,25.0,2017,2022,6.12,7.45,1.33,True,,2017-10-25,5.2,7.45,5.5,2023-02-26
+84,Herat,Obe Mahal-e-Karim khan,Harirud-Murghab,34.38583,63.20416,55.0,2017,2022,26.4,35.2,8.8,True,,2017-10-11,26.4,36.5,35.3,2023-12-02
+90,Herat,Shindand Sar kariz,Helmand,33.37565,62.25063,50.0,2017,2022,10.92,14.5,3.58,True,,2017-10-25,10.59,14.6,14.6,2023-02-26
+91,Balkh,Mazar-esharif Baba Yadgar,Northern,36.7207,67.08566,65.0,2005,2022,7.15,19.75,12.6,True,,2005-12-14,6.25,22.12,19.7,2023-01-08
+92,Balkh,Sholgara Qadim,Northern,36.31969,66.88483,41.0,2006,2022,25.32,30.07,4.75,True,,2006-01-17,24.95,35.3,32.2,2023-01-08
+95,Herat,Koshk-e-Naw Yaka Darakht,Harirud-Murghab,34.87261,62.2374,35.0,2017,2022,11.67,13.8,2.13,True,,2017-10-08,10.93,13.95,13.3,2023-02-28
+96,Badghis,Qala-iNaw houz e khodaee,Harirud-Murghab,34.8875,63.0676,35.0,2017,2022,22.89,22.8,-0.09,True,,2017-10-18,13.2,23.1,14.5,2023-02-18
+97,Badghis,Moqor Kharistan,Harirud-Murghab,34.94639,63.21209,40.0,2017,2022,7.93,10.5,2.57,True,,2017-10-20,5.43,10.2,9.5,2023-02-22
+98,Badghis,Qala-iNaw Shorghul,Harirud-Murghab,34.92573,63.1311,50.0,2017,2022,17.93,21.2,3.27,True,,2017-10-19,17.91,22.22,21.2,2023-02-19
+100,Kandahar,Kandahar Karte Malimin,Helmand,31.61688,65.7477,28.5,2017,2022,13.78,23.2,9.42,True,,2017-11-01,12.85,23.44,23.44,2023-01-05
+101,Kandahar,Kandahar Shorandam,Helmand,31.58345,65.82175,30.0,2017,2022,11.8,18.28,6.48,True,,2017-10-30,10.7,18.28,18.18,2023-01-04
+102,Samangan,Hazrat-eSultanHusain Khil Gar Gari,Northern,36.48868,67.87737,84.0,2017,2022,21.8,23.1,1.3,True,,2017-10-10,21.56,23.1,22.8,2023-01-08
+103,Kandahar,Kandahar Kandahar City,Helmand,,,,2004,2022,22.1,39.5,17.4,True,,,,,,
+125,Herat,Karukh Robate Saliman,Harirud-Murghab,34.32581,62.44276,37.0,2007,2022,33.27,36.5,3.23,True,,2007-03-19,33.05,36.7,35.95,2023-02-11
+126,Herat,Pashtun Zarghun Marwa1,Harirud-Murghab,,,,2007,2022,14.13,19.45,5.32,True,,,,,,
+127,Herat,Obe Hawashanasi,Harirud-Murghab,34.38273,63.16942,46.5,2007,2022,38.32,47.3,8.98,False,last level outside the range in the portal,2007-03-26,38.32,45.63,44.8,2022-10-29
+140,Badghis,Qala-iNaw First Area,Harirud-Murghab,34.98465,63.12362,35.0,2007,2022,11.97,16.5,4.53,True,,2007-05-10,11.52,17.95,16.4,2023-02-23
+141,Badghis,Qala-iNaw Laman,Harirud-Murghab,34.7523,63.10345,25.0,2007,2022,8.56,12.2,3.64,True,,2007-05-12,8.56,12.2,12.0,2023-02-18
+144,Faryab,Khwaja Sabz Posh Deh Now School,Northern,36.07253,64.84024,55.0,2008,2022,29.9,37.0,7.1,True,,2008-03-18,29.259122,37.5,35.1,2023-02-18
+146,Faryab,Pashtun Kot Khwaja Musa School,Northern,36.03494,64.66569,49.5,2007,2022,24.25,25.05,0.8,True,,2007-08-30,23.78,25.68,24.95,2023-02-19
+147,Faryab,Pashtun Kot Jamshidi School,Northern,35.88859,64.8245,50.5,2008,2022,26.36,33.4,7.04,True,,2008-09-01,26.26,34.55,32.32,2023-02-21
+149,Faryab,Shirin Taqab Fiz Abad Shamsudin School,Northern,36.29333,64.87269,51.0,2007,2022,22.94,26.27,3.33,True,,2007-08-31,22.43,26.71,25.97,2023-02-25
+150,Badghis,Qala-iNaw Laman Zadshay,Harirud-Murghab,34.83383,63.11654,30.0,2007,2022,6.3,7.9,1.6,True,,2007-08-10,6.12,9.75,8.8,2023-02-18
+151,Herat,Shindand Mughulan,Helmand,33.37397,62.27296,30.0,2007,2022,9.71,15.9,6.19,True,,2007-10-23,9.01,16.3,16.3,2023-02-26
+154,Badghis,Muqur Sanjitak,Harirud-Murghab,34.98492,63.23637,26.0,2007,2021,3.35,4.1,0.75,True,,2007-11-13,2.43,5.1,4.15,2023-02-20
+155,Faryab,Qaramqul Qaramqul High School (Nasir Shahid),Northern,36.86487,65.08395,53.0,2009,2022,12.07,16.05,3.98,True,,2009-02-03,10.24,16.86,16.45,2023-02-20
+156,Balkh,Char Bolak Baday Balkhi School,Northern,36.77278,66.5939,52.0,2008,2022,5.53,10.0,4.47,True,,2008-08-25,5.37,10.5,10.5,2023-01-09
+157,Balkh,Char Bolak Abo Shakor Balkhi School,Northern,36.75317,66.67047,52.0,2008,2022,6.62,14.0,7.38,True,,2008-01-03,6.52,15.1,14.2,2023-01-10
+158,Jawzjan,Aqcha Qara Boyean School,Northern,36.85059,66.21063,53.0,2008,2022,21.22,28.45,7.23,True,,2008-01-03,20.87,29.3,28.12,2023-01-07
+159,Jawzjan,Faizabad Nasir Shaid School,Northern,36.81638,66.45349,46.0,2008,2022,19.27,17.55,-1.72,True,,2008-01-14,17.2,19.56,17.4,2023-01-09
+162,Faryab,Khan-eCharbagh Khan-eCharbagh School,Northern,37.00222,65.22091,45.0,2009,2022,27.18,29.28,2.1,True,,2009-02-08,26.47,29.34,29.05,2023-02-20
+163,Faryab,Qurghan Qurghan School (M.Kamal Shahid),Northern,36.9192,65.09017,50.0,2009,2022,15.49,18.21,2.72,True,,2009-02-09,14.76,19.15,18.05,2023-02-20
+164,Faryab,Qurghan Abo-Yosof Andkhoye Primary School,Northern,36.95268,65.09908,50.0,2009,2022,19.1,21.79,2.69,True,,2009-06-12,18.7,21.94,21.61,2023-02-20
+166,Badghis,Qala-iNaw Airport,Harirud-Murghab,34.99134,63.1227,35.0,2008,2022,14.8,24.0,9.2,True,,2008-10-10,14.28,25.1,24.4,2023-02-20
+167,Herat,Zenda Jan Tahied,Harirud-Murghab,34.3942,61.78894,20.0,2008,2022,13.12,18.45,5.33,True,,2008-12-03,10.07,18.45,18.3,2023-02-16
+168,Herat,DACAAR OFFICE,Harirud-Murghab,34.33501,62.21533,90.0,2008,2022,4.55,9.1,4.55,True,,2008-12-28,3.58,10.97,10.4,2023-05-02
+175,Herat,Kohsan Haji Alishir,Harirud-Murghab,34.67484,61.19207,42.0,2009,2022,11.3,12.1,0.8,True,,2009-04-01,8.12,14.05,12.95,2023-02-15
+179,Faryab,Maimana Kariz Qala School,Northern,35.98633,64.71217,50.0,2009,2022,15.99,18.34,2.35,True,,2009-06-07,14.98,18.44,17.44,2023-02-19
+180,Faryab,Khwaja Sabz Posh Qara Shikhi Boy School,Northern,36.14588,64.87395,50.0,2009,2022,10.98,11.48,0.5,True,,2009-04-04,10.41,14.23,11.07,2023-02-18
+181,Herat,Gozara Rawza Bagh,Harirud-Murghab,34.23463,62.21219,45.0,2009,2022,17.12,26.4,9.28,True,,2009-07-20,16.68,27.25,26.95,2023-02-06
+182,Herat,Adraskan Adraskan School,Helmand,33.64366,62.26706,35.0,2009,2022,7.83,11.6,3.77,True,,2009-09-27,6.43,11.7,11.68,2023-02-25
+183,Herat,Zenda Jan Deh Surkh,Harirud-Murghab,34.38832,61.9128,33.0,2009,2022,8.35,9.85,1.5,True,,2009-09-01,7.24,10.25,9.6,2023-02-14
+187,Faryab,Pashtun Kot Deh Azizan Midal School,Northern,35.91862,64.78183,63.0,2010,2022,29.66,38.82,9.16,True,,2010-06-02,29.15,39.52,37.6,2023-02-21
+188,Faryab,Maimana Chaghatak midal School,Northern,35.95216,64.74659,63.0,2010,2022,15.61,17.67,2.06,True,,2010-06-06,15.3,18.46,16.75,2023-02-23
+190,Herat,Enjil (Jagharah) Yahya Khan,Harirud-Murghab,34.28966,62.20037,28.0,2010,2022,2.68,5.0,2.32,True,,2010-08-24,1.94,7.3,7.0,2023-06-02
+191,Herat,Enjil Karti Sufla,Harirud-Murghab,34.32457,62.19875,35.0,2010,2022,10.45,11.3,0.85,True,,2010-08-25,8.56,14.05,13.0,2023-05-02
+192,Herat,Enjil Qafaslan,Harirud-Murghab,34.30951,62.19362,35.0,2010,2022,8.2,8.7,0.5,True,,2010-08-25,6.41,11.8,10.6,2023-02-06
+193,Herat,Gozara Urdo Bagh,Harirud-Murghab,34.26608,62.21325,30.0,2010,2022,8.45,13.8,5.35,True,,2010-08-26,7.28,25.0,25.0,2023-06-02
+194,Herat,Enjil (Kabul iha) Qalwar,Harirud-Murghab,34.33506,62.15604,30.0,2010,2022,2.8,7.35,4.55,True,,2010-08-27,2.15,8.73,8.2,2023-02-14
+195,Herat,Enjil Zaman Abad,Harirud-Murghab,34.33257,62.23848,45.0,2010,2022,2.19,8.15,5.96,True,,2010-08-26,1.97,11.8,10.5,2023-02-05
+196,Herat,Gozara Qawashan,Harirud-Murghab,34.25041,62.22144,45.0,2010,2022,14.48,17.1,2.62,True,,2010-08-27,12.38,19.18,18.6,2023-06-02
+197,Herat,Herat Nine Area,Harirud-Murghab,34.34866,62.17828,28.0,2010,2022,16.2,19.9,3.7,True,,2010-07-28,15.2,21.46,20.1,2023-02-05
+199,Herat,Kohsan Qala-e-Mushi,Harirud-Murghab,34.64518,61.22171,42.0,2010,2022,8.1,11.85,3.75,True,,2010-09-05,6.43,11.85,11.0,2023-02-15
+200,Faryab,Almar Chaghatak High School,Northern,35.88084,64.15876,80.0,2010,2022,34.99,25.64,-9.35,True,,2011-01-28,24.8,38.43,25.05,2023-02-22
+201,Faryab,Almar Arab Aqsay High School,Northern,35.861453,64.586501,78.0,2011,2022,59.99,57.64,-2.35,True,,2011-01-28,56.3,62.39,57.02,2023-02-22
+202,Badghis,Qala-iNaw Tagab Ismail,Harirud-Murghab,34.96266,63.09411,35.0,2011,2022,17.86,17.0,-0.86,True,,2011-01-11,13.55,18.6,17.0,2023-02-19
+203,Badghis,Qala-iNaw Bagh Dashty,Harirud-Murghab,34.97381,63.1627,60.0,2011,2022,12.55,15.15,2.6,True,,2011-01-12,12.48,16.46,15.5,2023-02-20
+205,Herat,Karukh Badghis Road,Harirud-Murghab,34.49749,62.58968,54.0,2011,2022,23.11,27.3,4.19,True,,2011-03-10,22.85,28.24,27.95,2023-02-24
+206,Herat,Obe Muslim Abad,Harirud-Murghab,34.37229,63.14864,45.0,2011,2022,42.15,44.8,2.65,True,,2011-05-07,38.59,45.85,44.9,2023-02-12
+207,Herat,Pashtun Zarghun Tuoran Abad,Harirud-Murghab,34.25907,62.9009,97.0,2011,2022,31.5,38.05,6.55,True,,2011-05-08,31.5,40.0,37.95,2023-02-11
+208,Herat,Koshk-e-Naw Haft Ulya,Harirud-Murghab,34.88386,62.09665,25.0,2011,2022,12.71,13.4,0.69,True,,2011-04-18,11.78,17.9,13.3,2023-02-27
+209,Herat,Zenda Jan Tawhed,Harirud-Murghab,34.40127,61.79555,85.0,2011,2022,16.83,25.1,8.27,False,last level outside the range in the portal,2011-05-08,15.43,19.75,19.5,2023-02-16
+210,Herat,Ghurian Faghdan,Harirud-Murghab,34.35955,61.48573,75.0,2011,2022,7.8,10.15,2.35,True,,2011-05-06,6.85,10.15,10.0,2023-02-16
+225,Balkh,Chimtal zawly,Northern,36.65718,66.79852,60.0,2017,2022,41.73,43.9,2.17,True,,2017-11-21,39.95,45.9,45.9,2023-01-05
+230,Herat,Enjil Shadi Jan,Harirud-Murghab,34.28554,62.35039,34.0,2011,2022,10.43,17.1,6.67,True,,2011-03-27,10.11,17.95,15.75,2023-02-13
+231,Herat,Enjil Qaybatan,Harirud-Murghab,34.34198,62.13463,90.0,2011,2022,12.79,17.2,4.41,True,,2011-06-27,12.79,16.85,16.8,2023-03-01
+232,Herat,Enjil Jabrail,Harirud-Murghab,34.36834,62.13958,105.0,2011,2022,21.95,27.25,5.3,True,,2011-06-27,21.85,27.2,27.0,2023-02-15
+234,Balkh,Balkh Buryabaf,Northern,36.84726,66.85373,21.9,2011,2022,3.66,13.9,10.24,True,,2011-08-21,3.15,14.45,12.35,2023-01-04
+235,Balkh,Dawlatabad Dawlatabad (Kochai by Taka),Northern,36.98357,66.82383,30.5,2011,2022,18.9,27.3,8.4,True,,2011-08-20,18.8,28.1,27.18,2023-01-04
+236,Balkh,Sholgara Bodana Qala,Northern,36.51997,66.94279,30.3,2011,2022,19.0,19.8,0.8,True,,2011-08-18,18.9,21.5,19.85,2023-01-08
+237,Balkh,Sholgara Alqajar,Northern,36.48773,66.91462,38.0,2011,2022,20.0,21.0,1.0,True,,2011-08-15,19.01,21.5,20.85,2023-01-08
+238,Balkh,Dehdadi Sharif Abad,Northern,36.66595,67.02299,24.0,2011,2022,16.15,16.7,0.55,True,,2011-08-14,15.1,17.9,16.8,2023-01-07
+239,Balkh,Dehdadi Chalgazi,Northern,36.71693,66.99294,35.0,2011,2022,23.0,30.82,7.82,True,,2011-08-13,21.92,31.75,30.75,2023-01-07
+240,Balkh,Khulm Deh Heshan,Northern,36.76805,67.6987,55.0,2011,2022,40.0,46.6,6.6,True,,2011-08-11,40.0,47.0,46.63,2023-01-10
+241,Balkh,Khulm Masjed Burhan,Northern,36.69357,67.70155,56.0,2011,2022,14.5,14.1,-0.4,True,,2011-08-10,13.15,15.66,13.65,2023-01-10
+242,Balkh,Balkh Shpola (Deh Bebe),Northern,36.78503,66.93548,25.0,2011,2022,6.0,14.65,8.65,True,,2011-08-09,5.25,15.4,14.38,2023-01-04
+243,Balkh,Balkh Charbagh-eGulshan,Northern,36.75124,66.85649,31.2,2011,2022,8.1,15.8,7.7,True,,2011-08-08,6.81,16.3,15.35,2023-01-04
+244,Balkh,Nahr-eShahi Takhta Pul,Northern,36.73551,67.02087,31.0,2011,2022,11.7,19.2,7.5,True,,2011-08-07,9.97,20.35,19.1,2023-01-08
+245,Balkh,Nahr-eShahi Nasaji,Northern,36.68357,67.08424,36.7,2011,2022,25.6,34.8,9.2,True,,2011-08-06,25.31,35.15,34.85,2023-01-07
+246,Samangan,Hazrat-eSultan Center of District,Northern,36.45699,67.89357,35.0,2011,2022,4.8,9.65,4.85,True,,2011-08-17,4.65,9.65,7.5,2023-01-08
+247,Samangan,Hazrat-eSultan Gadi,Northern,36.46904,67.89185,17.5,2011,2022,4.25,4.56,0.31,True,,2011-08-17,3.29,6.0,5.2,2023-01-08
+248,Jawzjan,Shiberghan Masjed Qazanchi,Northern,36.66923,65.77071,30.7,2011,2022,20.4,27.3,6.9,True,,2011-08-16,19.25,27.8,27.45,2023-01-05
+249,Jawzjan,Shiberghan Center (Khir Khana Area),Northern,36.65194,65.75404,34.0,2011,2022,23.1,31.7,8.6,True,,2011-08-16,21.62,31.75,30.55,2023-01-05
+250,Jawzjan,Shiberghan Marghab,Northern,36.62891,65.75377,31.5,2011,2022,23.5,28.5,5.0,True,,2011-08-16,22.13,29.4,28.0,2023-01-05
+251,Herat,Koshk-e-Naw Yaka Dokan,Harirud-Murghab,34.97406,62.19063,15.0,2011,2022,5.13,6.1,0.97,True,,2011-07-16,4.48,6.9,5.9,2023-02-28
+252,Badghis,Qala-iNaw Haji Abad,Harirud-Murghab,35.00038,63.12115,50.0,2011,2022,33.1,35.5,2.4,True,,2011-07-12,31.98,35.55,33.2,2023-02-23
+253,Faryab,Khwaja Sabz Posh Kata Qishlaq School,Northern,36.02252,64.87137,60.0,2012,2022,13.25,14.65,1.4,True,,2012-06-02,11.5,15.21,11.58,2023-02-18
+254,Faryab,Pashtun Kot Baloch Payeen (AbRauf Nafir Faryabi school),Northern,35.89709,64.83057,59.5,2012,2022,29.15,36.6,7.45,True,,2012-06-06,28.68,37.5,36.7,2023-02-21
+255,Herat,Obe Shar-e-Naw,Harirud-Murghab,34.38668,63.16403,130.0,2012,2022,64.53,71.75,7.22,True,,2012-01-23,59.48,72.3,66.2,2023-02-12
+257,Faryab,Shirin Taqab Islam Qala,Northern,36.23701,64.86464,70.0,2012,2022,25.39,27.57,2.18,True,,2012-10-15,23.99,27.82,25.82,2023-02-18
+262,Herat,Enjil Shoqufan,Harirud-Murghab,34.41768,62.09065,80.0,2012,2022,11.4,14.35,2.95,True,,2012-11-05,9.68,14.35,11.4,2023-02-06
+263,Herat,Gozara Rawzabagh Sharghi,Harirud-Murghab,34.24017,62.22209,80.0,2012,2022,14.13,21.25,7.12,True,,2012-11-05,13.87,21.25,21.25,2023-06-02
+265,Faryab,Dawlataba d Jar Qala,Northern,36.36473,64.90282,50.0,2013,2022,23.65,26.45,2.8,True,,2013-03-01,22.73,26.45,25.39,2023-02-20
+294,Herat,Karukh Machghandak School,Harirud-Murghab,34.38028,61.77561,72.0,2013,2022,0.35,11.8,11.45,False,first level outside the range in the portal,2013-03-11,6.44,11.8,11.15,2023-02-16
+295,Balkh,Balkh Nawbahar Balkh School,Northern,36.75692,66.88446,60.0,2014,2022,10.71,18.7,7.99,True,,2014-04-18,10.64,18.7,17.15,2023-01-02
+296,Balkh,Dehdadi Abu Zaid Balkhy School,Northern,36.69588,67.04329,70.0,2014,2022,27.26,35.2,7.94,True,,2014-04-18,27.26,35.7,35.1,2023-01-08
+297,Balkh,Nahr-eShahi Langar Khana,Northern,36.7374,67.00633,69.0,2014,2022,13.48,20.7,7.22,True,,2014-04-18,13.48,21.75,20.9,2023-01-08
+298,Faryab,Khwaja Sabz Posh Sari Qala School,Northern,36.10176,64.84192,70.0,2014,2022,27.74,36.1,8.36,True,,2014-01-05,25.21,36.1,35.85,2023-02-23
+322,Faryab,Gurziwan Sarchakan,Northern,35.70753,65.23023,57.5,2014,2022,25.51,24.76,-0.75,True,,2014-12-29,13.26,27.18,23.05,2023-02-28
+323,Faryab,Belcheragh Belcheragh School,Northern,35.84711,65.42892,60.0,2014,2022,13.24,17.56,4.32,True,,2014-12-29,11.3,31.4,29.02,2023-02-28
+324,Balkh,Dehdadi Kaka Kot,Northern,36.70412,66.95071,70.0,2015,2022,37.7,45.0,7.3,True,,2015-02-02,37.42,45.4,45.0,2023-01-07
+325,Balkh,Balkh Ghulam Jelani Bakhtary,Northern,36.69399,66.90936,90.0,2015,2022,39.59,46.2,6.61,True,,2015-01-12,35.52,46.4,46.0,2023-01-04
+326,Balkh,Sholgara Ahmadul Khezerya,Northern,36.36424,66.88004,85.0,2015,2022,13.23,14.4,1.17,True,,2015-01-11,11.4,14.75,14.6,2023-01-08
+327,Herat,Gozara Mala-I Dasht,Harirud-Murghab,34.22495,62.22762,50.0,2014,2022,24.3,30.55,6.25,True,,2014-05-10,24.23,30.55,30.0,2023-02-25
+333,Faryab,Pashtun Kot Dawlat Murad Keptan School,Northern,35.89122,64.80669,85.0,2015,2022,62.69,72.33,9.64,True,,2015-11-15,62.13,73.09,71.56,2023-02-23
+334,Faryab,Shirin Taqab Kohe Sayad Grill School,Northern,36.265,64.85867,60.0,2015,2022,31.0,29.79,-1.21,True,,2015-11-15,28.05,31.44,28.05,2023-02-25
+338,Faryab,Maimana Jamyat Secondary School,Northern,35.9125,64.79816,65.0,2017,2022,34.95,45.88,10.93,True,,2017-01-18,31.36,46.4,45.82,2023-02-18
+341,Kandahar,Kandahar Mirwais Mi na,Helmand,,,,2017,2022,15.7,22.6,6.9,True,,,,,,
+342,Kandahar,Kandahar Khwajak Baba,Helmand,31.61699,65.73429,31.0,2017,2022,17.48,27.23,9.75,True,,2017-11-01,16.75,27.23,27.13,2023-01-05
+343,Kandahar,Maiwand Patalai,Helmand,,,,2017,2022,43.35,61.5,18.15,True,,,,,,
+344,Kandahar,Kandahar Temoryan,Helmand,,,,2017,2022,9.8,35.0,25.2,True,,,,,,
+345,Kandahar,Kandahar Shila,Helmand,31.56294,65.71259,40.0,2017,2022,8.3,18.9,30.0,False,printed difference does not match the two levels,2017-10-29,8.3,32.46,32.46,2023-01-08
+346,Kandahar,Arghandab Durayee,Helmand,31.65957,65.6704,33.0,2017,2022,15.45,26.0,10.55,True,,2017-11-01,11.0,26.0,25.5,2023-01-09
+347,Kandahar,Arghandab Sarkari Bagh,Helmand,31.71508,65.70609,25.0,2017,2021,14.0,20.17,6.17,False,record shorter than five years,2017-10-29,12.2,20.17,19.93,2023-01-09
+348,Kandahar,Spin Boldak Akhond zadah,Helmand,,,,2017,2022,4.9,8.3,3.4,True,,,,,,
+349,Kandahar,Spin Boldak Abdullah,Helmand,31.3681,65.93395,20.0,2017,2022,8.28,12.1,3.82,True,,2017-11-06,8.16,13.32,13.0,2023-01-04
+350,Kandahar,Panjwai Muhajer,Helmand,31.53905,65.46316,36.0,2017,2022,8.99,11.5,2.51,True,,2017-11-15,8.42,22.1,21.8,2023-01-10
+351,Kandahar,Zhari Zaman Agha,Helmand,31.62587,65.53263,29.0,2017,2022,16.2,23.4,7.2,True,,2017-11-11,15.2,23.7,23.7,2023-01-03
+352,Kandahar,Zhari Kandaharai Mama,Helmand,31.58822,65.45608,50.0,2017,2022,16.28,26.1,9.82,True,,2017-11-02,13.0,27.1,26.2,2023-01-10
+353,Kandahar,Daman Family,Helmand,31.61471,65.848,47.0,2017,2022,10.77,29.5,18.73,True,,2017-11-02,10.1,30.58,29.0,2023-01-05
+354,Kandahar,Daman Mand Hesar,Helmand,,,,2017,2022,14.2,36.6,22.4,True,,,,,,
+355,Helmand,Lashkarga h Emam Reza,Helmand,31.62564,64.37989,75.0,2017,2022,8.57,10.95,2.38,True,,2017-11-15,8.3,11.7,10.95,2023-01-09
+356,Helmand,Lashkarga h Qala-eKuhna,Helmand,31.57084,64.35711,67.5,2017,2022,13.33,15.8,2.47,True,,2017-11-14,12.48,17.2,15.95,2023-01-09
+357,Helmand,Nahr-eSaraj Naw abad,Helmand,31.79589,64.5778,65.0,2017,2022,24.1,27.0,2.9,True,,2017-11-13,23.53,27.85,27.0,2023-01-10
+358,Helmand,Nahr-eSaraj Jan Mama,Helmand,31.81878,64.524,68.0,2017,2022,18.85,26.7,7.85,True,,2017-11-12,18.28,27.85,27.3,2023-01-10
+359,Zabul,Tarna k Wa Jaldak Sayed M. khan,Helmand,31.79417,66.31448,18.0,2017,2022,8.8,13.1,4.3,True,,2017-10-28,7.6,20.0,13.2,2023-01-07
+360,Zabul,Qalat Pakolzo,Helmand,32.06576,66.8688,46.0,2017,2022,13.99,16.2,2.21,True,,2017-11-05,13.27,16.7,16.2,2023-01-07
+361,Zabul,Qalat Hawa shenasi,Helmand,32.10397,66.91209,36.0,2017,2022,24.06,29.8,5.74,True,,2017-11-05,21.34,29.8,29.8,2023-01-08
+362,Zabul,Shah Jui Parenda khil,Helmand,32.48973,67.38285,57.0,2017,2022,42.17,53.1,10.93,True,,2017-11-04,40.68,54.5,54.5,2023-01-09
+363,Zabul,Shah Jui Haji murad.M,Helmand,,,,2017,2022,17.87,53.5,35.63,True,,,,,,
+367,Balkh,Chimtal Oroz Gani,Northern,36.66951,66.73603,45.0,2017,2022,18.36,21.4,3.04,True,,2017-10-31,17.92,21.9,21.2,2023-01-05
+368,Balkh,Dawlatabad Baghi shore,Northern,36.92313,66.83458,50.0,2017,2022,13.51,17.6,4.09,True,,2017-10-08,13.08,19.2,17.4,2023-01-04
+369,Jawzjan,Aqcha Baghi-e-Rashid,Northern,36.90811,66.19578,37.0,2017,2022,10.77,15.8,5.03,True,,2017-10-23,9.77,17.2,15.4,2023-01-07
+370,Jawzjan,Faizabad Gorj gak,Northern,36.77294,66.49852,11.0,2014,2022,5.1,10.2,5.1,True,,2014-04-14,4.42,10.3,10.0,2023-01-09
+371,Samangan,Aybak Gul Qishlaq Now Abad,Northern,36.27952,67.97912,72.0,2017,2022,46.15,58.49,12.34,True,,2017-10-09,45.0,58.6,55.9,2023-01-08
+373,Samangan,Hazrat-eSultan Shar Qul,Northern,36.50568,67.83211,33.0,2016,2022,14.71,17.0,2.29,True,,2016-06-26,14.31,17.0,15.4,2023-01-08
+374,Samangan,Feroz Nakhachir Yousef Zai,Northern,36.54756,67.69687,35.0,2017,2022,13.45,21.1,7.65,True,,2017-10-28,11.62,21.1,19.2,2023-01-07
+375,Jawzjan,Khaniqa Mesir Danchi,Northern,,,,2017,2022,21.45,22.0,0.55,True,,,,,,
+376,Jawzjan,Khaniqa Eq Rabat Elamya,Northern,36.83847,66.11426,60.0,2017,2022,24.56,31.2,6.64,True,,2017-11-20,24.45,31.7,31.0,2023-01-07
+377,Sar-e-Pul,Sayyad Balock Col,Northern,36.13847,65.82997,44.0,2017,2022,30.35,39.9,9.55,False,last level outside the range in the portal,2017-11-19,26.54,32.93,32.85,2023-01-10
+378,Sar-e-Pul,Saripul Kona Bazar,Northern,36.22703,65.9415,48.0,2017,2022,18.66,22.0,3.34,True,,2017-11-19,17.33,26.31,25.7,2023-01-10
+379,Sar-e-Pul,Saripul Markaz Bazar,Northern,36.26432,65.92007,60.0,2017,2022,22.45,26.7,4.25,True,,2017-11-19,18.22,27.82,26.5,2023-01-10
+382,Balkh,Balkh Bandar Mazar,Northern,36.75791,66.9034,35.0,2017,2022,11.4,15.9,4.5,True,,2017-11-16,10.05,16.55,15.68,2023-01-02
+383,Herat,Ghurian Bornabad,Harirud-Murghab,34.38552,61.6036,30.0,2017,2022,6.5,7.1,0.6,True,,2017-09-23,4.43,7.6,6.75,2023-02-16
+384,Herat,Enjil Noqra,Harirud-Murghab,34.38494,62.03519,20.0,2017,2022,5.7,8.9,3.2,False,last level outside the range in the portal,2017-09-27,2.41,7.52,5.7,2023-02-14
+385,Badghis,Qadis Omar big ha,Harirud-Murghab,34.80019,63.45016,45.0,2017,2022,11.95,13.1,1.15,True,,2017-09-29,9.34,13.45,12.5,2023-01-07
+386,Badghis,Qadis zadsali,Harirud-Murghab,34.80337,63.4326,33.0,2017,2022,22.54,23.5,0.96,True,,2017-09-21,17.51,24.8,22.5,2023-02-22
+387,Badghis,Muqur Totak,Harirud-Murghab,34.94462,63.17985,30.0,2017,2022,4.83,6.2,1.37,True,,2017-09-23,4.73,8.68,6.2,2023-02-22
+388,Farah,Farah Darabad,Helmand,32.3505,62.03999,30.0,2017,2022,9.6,29.1,19.5,True,,2017-10-08,7.58,29.5,29.5,2023-02-09
+389,Farah,Farah Ashraf abad,Helmand,32.33445,62.11534,26.0,2017,2022,9.8,26.7,16.9,True,,2017-10-08,9.8,26.8,25.7,2023-02-07
+390,Farah,Farah Kurji,Helmand,32.37342,62.15647,30.0,2017,2022,8.7,25.1,16.4,True,,2017-10-07,8.7,25.5,25.0,2023-02-09
+391,Farah,Farah Yazdeh,Helmand,32.38713,62.10167,33.0,2017,2022,9.5,31.4,21.9,True,,2017-10-07,6.65,32.98,30.2,2023-02-07
+392,Herat,Enjil boshran,Harirud-Murghab,34.32357,62.01329,15.0,2017,2022,2.3,4.55,2.25,True,,2017-10-18,1.7,4.92,4.55,2023-02-14
+393,Herat,Gozara mirdawood,Harirud-Murghab,34.1017,62.22019,30.0,2017,2022,13.8,22.1,8.3,True,,2017-07-04,9.2,22.1,17.45,2023-02-25
+394,Herat,Ghurian Zang-e-saba,Harirud-Murghab,34.43402,61.44012,30.0,2017,2022,4.8,5.12,0.32,True,,2017-10-21,3.9,5.7,4.7,2023-02-16
+449,Balkh,Sholgara Sar-e-mang,Northern,36.4265,66.89978,45.0,2018,2022,10.81,11.4,0.59,False,record shorter than five years,2018-01-28,10.28,12.0,11.1,2023-01-08
+450,Balkh,Char Bolak Elman-ichawna,Northern,36.72551,66.79491,25.0,2018,2022,8.08,14.85,6.77,False,record shorter than five years,2018-01-26,8.02,16.2,14.75,2023-01-09
+452,Herat,Karukh Shastaka,Harirud-Murghab,34.47548,62.5848,25.0,2018,2022,15.0,17.7,2.7,False,last level outside the range in the portal; record shorter than five years,2018-03-11,13.66,15.95,15.25,2023-02-24
+453,Herat,Enjil cheshmaha,Harirud-Murghab,34.50363,62.17472,45.0,2018,2022,20.1,21.8,1.7,False,record shorter than five years,2018-03-15,18.64,22.6,21.0,2023-02-27
+454,Badghis,Qadis qadis school,Harirud-Murghab,34.80132,63.44207,16.0,2018,2022,18.24,20.55,2.31,False,record shorter than five years,2018-04-16,15.96,22.57,20.55,2023-02-22
+455,Badghis,Qala-iNaw Chakaran,Harirud-Murghab,34.99923,63.13813,20.0,2018,2022,11.05,12.6,1.55,False,record shorter than five years,2018-03-18,10.6,13.9,11.0,2023-02-21
+456,Badghis,Qala-iNaw Baghak,Harirud-Murghab,34.96521,63.14178,16.0,2018,2022,7.55,8.3,0.75,False,record shorter than five years,2018-03-19,5.39,9.3,7.5,2023-02-21
+457,Badghis,Qala-iNawQarghayto School,Harirud-Murghab,34.97536,63.15324,40.0,2018,2022,29.0,31.0,2.0,False,last level outside the range in the portal; record shorter than five years,2018-02-18,22.8,30.15,28.0,2023-02-20
+459,Faryab,Maimana Tukali Khana (Gawhar Shad Bigum High school ),Northern,35.92469,64.77418,70.0,2019,2022,41.44,49.17,7.73,False,record shorter than five years,2019-02-21,41.21,49.22,48.64,2023-02-23
+461,Faryab,Dawlataba d Topkhana Qala,Northern,36.419307,64.899017,44.0,2020,2022,26.004,27.0,0.996,False,record shorter than five years,2020-09-20,26.0,27.88,26.78,2023-02-20
+462,Faryab,Andkhoig Turkman Zabaan High School,Northern,36.9514,65.14003,70.0,2021,2022,27.0,28.37,1.37,False,record shorter than five years,2020-10-06,26.89,28.42,27.3,2023-02-20
+470,Kandahar,Kandahar Malajat,Helmand,31.60658,65.69459,35.0,2021,2022,21.53,30.9,9.37,False,record shorter than five years,2021-08-09,21.53,30.9,30.8,2023-01-07
+471,Kandahar,Kandahar Balakarz,Helmand,31.60692,65.72813,25.0,2021,2022,18.5,22.7,4.2,False,record shorter than five years,2021-08-11,18.5,22.7,22.5,2023-01-07
+472,Kandahar,Kandahar Norani Mina,Helmand,31.6057,65.77097,30.0,2021,2022,19.96,23.55,3.59,False,record shorter than five years,2021-08-11,19.96,23.9,23.68,2023-01-05
+473,Kandahar,Kandahar Kootal Morcha,Helmand,31.68665,65.71679,80.0,2021,2022,26.45,28.7,2.25,False,record shorter than five years,2021-08-17,25.3,28.7,28.5,2023-01-09
+474,Kandahar,Kandahar Mirza Mohammad,Helmand,31.63853,65.67316,38.0,2021,2022,18.54,33.3,14.76,False,record shorter than five years,2021-08-17,18.54,33.3,33.0,2023-01-07
+475,Kandahar,Kandahar Haji Aziz,Helmand,31.61266,65.79092,82.0,2021,2022,25.53,28.35,2.82,False,record shorter than five years,2021-08-21,25.2,28.4,28.4,2023-01-02
+476,Herat,Gozara Wazer Fatikhan School,Harirud-Murghab,34.22787,62.22011,37.0,2021,2022,28.7,31.1,2.4,False,record shorter than five years,2021-07-26,28.7,31.1,30.5,2023-02-15
+477,Herat,Herat Jada-e-Khwaja Ansar,Harirud-Murghab,34.36274,62.22362,60.0,2021,2022,36.6,37.3,0.7,False,record shorter than five years,2021-07-27,36.6,38.4,37.55,2023-02-05
+478,Herat,Enjil Shaydahi,Harirud-Murghab,34.36386,62.31379,60.0,2021,2022,22.1,24.25,2.15,False,record shorter than five years,2021-07-26,22.1,24.9,24.25,2023-02-13
+479,Herat,Herat Jada-e-Kaj,Harirud-Murghab,34.35519,62.19808,45.0,2021,2022,16.35,20.55,4.2,False,record shorter than five years,2021-07-27,16.35,20.55,20.5,2023-02-05
+480,Herat,Karukh Benafsh Dara,Harirud-Murghab,34.53188,62.75244,120.0,2021,2022,62.1,66.9,4.8,False,record shorter than five years,2021-08-31,61.45,71.96,67.8,2023-02-24
+482,Helmand,Lashkarga h PD#3,Helmand,31.61013,64.38258,73.0,2021,2022,12.2,12.6,0.4,False,record shorter than five years,2021-08-22,11.9,13.0,12.6,2023-01-09
+483,Helmand,Lashkarga h Haji Manan Kariz,Helmand,31.55964,64.38668,72.0,2021,2022,12.0,13.75,1.75,False,record shorter than five years,2021-08-23,11.82,13.9,13.1,2023-01-11
+484,Helmand,Lashkarga h Khesraw chawk,Helmand,31.60237,64.37761,75.0,2021,2022,16.0,16.35,0.35,False,record shorter than five years,2021-08-25,15.67,16.65,16.35,2023-01-09
+485,Helmand,Lashkarga h Loy Kariz,Helmand,31.56297,64.35751,70.0,2021,2022,14.0,16.3,2.3,False,record shorter than five years,2021-08-25,14.0,16.3,15.9,2022-12-03
+486,Helmand,Lashkarga h Safyan,Helmand,31.57882,64.38277,77.0,2021,2022,17.0,20.75,3.75,False,record shorter than five years,2021-08-28,16.8,21.0,20.7,2022-12-05
+487,Helmand,Lashkarga h Toortang,Helmand,31.59492,64.36264,75.0,2021,2022,16.0,13.95,-2.05,False,record shorter than five years,2021-08-28,13.6,16.7,13.95,2023-01-10
+488,Badghis,Bandari Herat,Harirud-Murghab,34.98164,63.146,45.0,2021,2022,14.35,21.0,6.65,False,record shorter than five years,2021-08-25,14.1,21.1,21.0,2023-02-19
+489,Badghis,Qala-iNawBaghban Sangi Panja,Harirud-Murghab,34.94144,63.08521,40.0,2021,2022,14.35,17.0,2.65,False,record shorter than five years,2021-08-25,14.35,17.35,17.0,2023-02-18
+490,Badghis,Qarghaito,Harirud-Murghab,34.98167,63.146,40.0,2021,2022,20.7,20.0,-0.7,False,record shorter than five years,2021-08-24,19.1,21.25,20.0,2023-02-20
+491,Badghis,Qala-iNaw Dahani Baghak,Harirud-Murghab,34.97852,63.1336,40.0,2021,2022,22.5,21.0,-1.5,False,record shorter than five years,2021-08-28,10.7,22.76,11.2,2023-02-21
+492,Badghis,Qala-iNaw Deh-e-Sorkhak,Harirud-Murghab,34.99038,63.13719,40.0,2021,2022,13.5,12.5,-1.0,False,record shorter than five years,2021-08-25,12.0,13.73,12.5,2023-01-10
+493,Badghis,Qala-iNaw Baghak-Jamalk,Harirud-Murghab,34.95141,63.14139,40.0,2021,2022,5.16,5.2,0.04,False,record shorter than five years,2021-08-25,4.15,5.73,5.2,2023-02-21
+500,Farah,Farah Bagh-e-Naw,Helmand,32.37079,62.09256,80.0,2021,2022,29.6,31.7,2.1,False,record shorter than five years,2022-08-19,29.55,32.4,31.0,2023-02-08
+501,Farah,Qala-e-Kah Kariz Mobin,Helmand,32.30117,61.67803,28.0,2021,2022,7.8,7.9,0.1,False,record shorter than five years,2022-08-17,7.5,8.45,7.9,2023-02-09
+502,Farah,Qala-e-Kah Per-e-Subz,Helmand,32.28731,61.62694,30.0,2021,2022,6.9,7.1,0.2,False,record shorter than five years,2022-08-17,6.5,7.6,7.12,2023-02-09
+503,Farah,Sheb-eKoh Baj Deh,Helmand,32.13496,61.69103,37.0,2021,2022,7.35,8.0,0.65,False,record shorter than five years,2022-08-18,7.35,8.2,8.0,2023-02-08
+504,Farah,Sheb-eKoh Dorah Joh,Helmand,32.18912,61.85946,30.0,2021,2022,9.9,10.1,0.2,False,record shorter than five years,2022-08-18,9.9,10.6,10.12,2023-02-08
