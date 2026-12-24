@@ -1,0 +1,11 @@
+land_model,basin,trend_of_the_summer_minimum_mm_yr,mean_seasonal_range_mm
+GLDAS Noah,Panj-Amu,-0.02001,77.15
+GLDAS Noah,Kabul,-0.0003413,37.74
+GLDAS VIC,Panj-Amu,-0.001465,99.86
+GLDAS VIC,Kabul,-0.0001861,52.15
+GLDAS CLSM,Panj-Amu,-0.0003796,45.46
+GLDAS CLSM,Kabul,6.383e-17,20.88
+FLDAS Noah,Panj-Amu,-0.009249,60.57
+FLDAS Noah,Kabul,3.05e-05,37.66
+ERA5-Land,Panj-Amu,-0.4364,165.1
+ERA5-Land,Kabul,8.069e-06,110.2

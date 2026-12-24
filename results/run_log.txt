@@ -1,0 +1,86 @@
+Afghanistan groundwater, run on 24 December 2026
+Python 3.13.18, numpy 2.5.3, pandas 3.0.5, xarray 2026.12.0, shapely 2.2.0, matplotlib 3.11.2
+ERA5-Land deep soil, largest yearly step / typical step: {'Kabul': 2.8, 'Panj-Amu': 3.1, 'Northern': 4.0, 'Harirud-Murghab': 2.3, 'Helmand': 5.6}
+GRACE solutions: GSFC, CSR, JPL, COST-G
+Land models: GLDAS Noah, GLDAS VIC, GLDAS CLSM, FLDAS Noah, ERA5-Land
+   GSFC: 2002-04 to 2026-09, 261 months with data
+   CSR: 2002-04 to 2026-09, 261 months with data
+   JPL: 2002-04 to 2026-09, 261 months with data
+   COST-G: 2002-04 to 2026-09, 261 months with data
+   GFZ: 2002-04 to 2026-09, 261 months with data
+Calibrating the trend test (about a minute) ...
+
+Groundwater trend, mm of water a year (90% range), glacier ice removed
+  2002-2021  Kabul             -1.8  (-6.1 to +2.5)   significant in 12 of 20 combinations
+  2002-2021  Panj-Amu          -2.9  (-6.4 to +0.8)   significant in 9 of 20 combinations
+  2002-2021  Northern          -1.7  (-3.6 to +1.3)   significant in 15 of 20 combinations
+  2002-2021  Harirud-Murghab   -6.4  (-9.0 to -4.0)   significant in 20 of 20 combinations
+  2002-2021  Helmand           -6.6  (-8.0 to -4.9)   significant in 20 of 20 combinations
+  2002-2026  Kabul             -3.1  (-5.9 to -0.1)   significant in 16 of 20 combinations
+  2002-2026  Panj-Amu          -5.3  (-8.8 to -1.9)   significant in 20 of 20 combinations
+  2002-2026  Northern          -1.1  (-4.0 to +0.6)   significant in 12 of 20 combinations
+  2002-2026  Harirud-Murghab   -5.6  (-8.2 to -3.3)   significant in 20 of 20 combinations
+  2002-2026  Helmand           -7.4  (-9.1 to -5.9)   significant in 20 of 20 combinations
+  GRACE 2002-2017  Kabul             -1.0  (-6.5 to +4.3)   significant in 10 of 20 combinations
+  GRACE 2002-2017  Panj-Amu          -0.2  (-5.1 to +6.1)   significant in 2 of 20 combinations
+  GRACE 2002-2017  Northern          -1.7  (-4.0 to +2.9)   significant in 14 of 20 combinations
+  GRACE 2002-2017  Harirud-Murghab   -6.0  (-9.2 to -3.4)   significant in 20 of 20 combinations
+  GRACE 2002-2017  Helmand           -5.5  (-7.2 to -3.4)   significant in 20 of 20 combinations
+  GRACE-FO 2018-2026  Kabul             -7.1  (-18.8 to +4.8)   significant in 13 of 20 combinations
+  GRACE-FO 2018-2026  Panj-Amu         -11.5  (-22.7 to +0.1)   significant in 14 of 20 combinations
+  GRACE-FO 2018-2026  Northern          +0.0  (-9.0 to +12.9)   significant in 8 of 20 combinations
+  GRACE-FO 2018-2026  Harirud-Murghab   -1.6  (-10.6 to +10.2)   significant in 13 of 20 combinations
+  GRACE-FO 2018-2026  Helmand           -8.2  (-17.2 to +0.4)   significant in 15 of 20 combinations
+
+Groundwater since June 2018, mm a year, by land model (mean of the GRACE solutions)
+                     land_model  Kabul  Panj-Amu  Northern  Harirud-Murghab  Helmand
+                     GLDAS Noah   -6.5      -9.9       0.3              0.1     -6.6
+                      GLDAS VIC   -3.2     -10.9       1.6              6.4     -3.0
+                     GLDAS CLSM   -9.5      -8.8      -2.8             -9.8    -12.3
+                     FLDAS Noah   -5.4      -8.6      -1.1             -4.2    -10.1
+                      ERA5-Land  -10.7     -10.8      -4.2             -4.6    -10.2
+         ERA5 (comparison only)  -17.4     -21.6     -21.5            -22.0    -12.0
+no change in soil or snow water  -15.7     -21.2     -12.7            -16.2    -15.2
+
+Groundwater since June 2018, mm a year, by GRACE solution (mean of the land models)
+                   grace  Kabul  Panj-Amu  Northern  Harirud-Murghab  Helmand
+                    GSFC   -4.7      -4.6      -0.9             -2.4     -4.7
+                     CSR    0.8     -12.6       8.1             -2.6    -12.7
+                     JPL  -12.8     -15.1      -4.7              0.5     -5.2
+                  COST-G  -10.7      -6.5      -6.0             -2.9     -9.2
+COST-G leakage-corrected  -14.7     -14.5       6.8              7.0    -12.3
+                     GFZ   -6.4      -4.9      -1.9             -0.1     -5.8
+
+Change of the groundwater trend from 2002-2017 to 2018-2026
+          basin       unit  before_2017  since_2018  change  low_90  high_90  probability_of_a_faster_loss
+          Kabul  mm a year        -0.99       -7.13   -6.55  -20.25     8.49                          0.71
+       Panj-Amu  mm a year        -0.22      -11.48  -11.59  -24.33     1.64                          0.93
+       Northern  mm a year        -1.69        0.04    0.20   -7.92    15.75                          0.49
+Harirud-Murghab  mm a year        -6.00       -1.59    4.11   -6.05    17.68                          0.27
+        Helmand  mm a year        -5.46       -8.16   -2.86  -12.15     5.95                          0.72
+All five basins km3 a year        -2.43       -4.41   -1.93   -6.44     2.57                          0.75
+
+Independent checks
+                                                           check   value                       unit                                        basis
+USGS wells 2004-2013, Kabul city: median fall of the water table    0.30                       m/yr                                     17 wells
+             USGS wells 2004-2013, outside the city: median fall   -0.03                       m/yr                                     31 wells
+              Monthly r, those wells and Kabul-basin groundwater    0.48                            102 months, 23 of them independent, p = 0.02
+                             the same without the seasonal cycle    0.20                            102 months, 30 of them independent, p = 0.29
+         Ministry wells 2013-2022, Kabul city: median total fall   21.00                          m                        91 wells over 281 km2
+                                   as water, specific yield 7.5%   -0.69 mm/yr over the Kabul basin                                             
+                                    as water, specific yield 15%   -1.38 mm/yr over the Kabul basin                                             
+            InSAR 2015-2022, Kabul: land sinking 7 mm/yr or more  418.98                        km2                    46% of the basin observed
+         InSAR 2015-2022, Panj-Amu: land sinking 7 mm/yr or more 1460.64                        km2                    55% of the basin observed
+         InSAR 2015-2022, Northern: land sinking 7 mm/yr or more  323.23                        km2                    82% of the basin observed
+  InSAR 2015-2022, Harirud-Murghab: land sinking 7 mm/yr or more    2.44                        km2                    53% of the basin observed
+          InSAR 2015-2022, Helmand: land sinking 7 mm/yr or more 2323.61                        km2                    69% of the basin observed
+
+Rainfall change after water year 2020, per cent
+                record late_years early_years  Kabul  Panj-Amu  Northern  Harirud-Murghab  Helmand
+             CHIRPS v3  2021-2026   2002-2020  -26.0     -28.0     -41.0            -41.0    -36.0
+             GPCP v2.3  2021-2026   2002-2020  -27.0     -21.0     -29.0            -33.0    -30.0
+            GPCC v2022  2021-2026   2002-2020  -46.0     -17.0     -29.0            -33.0    -34.0
+             ERA5-Land  2021-2026   2003-2020   -5.0     -11.0     -17.0            -17.0    -17.0
+FLDAS (from CHIRPS v2)  2021-2026   2003-2020  -13.0     -20.0     -25.0            -28.0    -24.0
+
+Done in 63 s.

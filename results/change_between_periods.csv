@@ -1,0 +1,7 @@
+basin,unit,before_2017,since_2018,change,low_90,high_90,probability_of_a_faster_loss
+Kabul,mm a year,-0.9884,-7.131,-6.555,-20.25,8.488,0.7139
+Panj-Amu,mm a year,-0.2227,-11.48,-11.59,-24.33,1.64,0.9262
+Northern,mm a year,-1.69,0.04262,0.204,-7.916,15.75,0.4895
+Harirud-Murghab,mm a year,-6.004,-1.59,4.106,-6.048,17.68,0.2651
+Helmand,mm a year,-5.462,-8.163,-2.863,-12.15,5.949,0.715
+All five basins,km3 a year,-2.43,-4.413,-1.928,-6.44,2.569,0.7467

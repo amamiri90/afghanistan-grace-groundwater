@@ -1,0 +1,6 @@
+basin,alluvium_pct,grace_loss_mm_yr,loss_low,loss_high,matching_fall_high_yield_m_yr,matching_fall_low_yield_m_yr,wells,falling,median_rate_m_yr,rate_quartile_1,rate_quartile_3,yield_that_would_match_pct
+Kabul,13.7,3.125,0.0999,5.918,0.1521,0.6165,,,,,,
+Panj-Amu,14.6,5.307,1.876,8.795,0.2423,0.9824,,,,,,
+Northern,24.9,1.098,-0.606,3.964,0.0294,0.1192,67,61,0.5164,0.1762,0.8022,0.8539
+Harirud-Murghab,15.5,5.626,3.347,8.197,0.242,0.981,66,64,0.301,0.1337,0.4931,12.06
+Helmand,34.2,7.416,5.934,9.135,0.1446,0.5861,34,33,1.338,0.605,3.006,1.621

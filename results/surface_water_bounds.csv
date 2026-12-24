@@ -1,0 +1,9 @@
+basin,assumption,million_m3,mm_over_the_basin,window,groundwater_trend_mm_yr,change_if_removed_mm_yr,month_of_the_step
+Harirud-Murghab,"Salma: empty before its opening in June 2016, full ever since",633,8.152,2002-2026,-5.907,-0.4319,2016-06
+Harirud-Murghab,"Salma: empty before its opening in June 2016, full ever since",633,8.152,GRACE-FO 2018-2026,-2.199,-3.109e-15,2016-06
+Helmand,"Kajaki and Dahla: from full to empty for good, in the worst month",1648,5.053,2002-2026,-7.228,0.3131,2014-07
+Helmand,"Kajaki and Dahla: from full to empty for good, in the worst month",1648,5.053,GRACE-FO 2018-2026,-8.215,1.045,2023-01
+Helmand,"Hamun lakes: the area of 1999, one metre deep, lost for good in the worst month",3809,11.68,2002-2026,-7.228,0.7029,2014-07
+Helmand,"Hamun lakes: the area of 1999, one metre deep, lost for good in the worst month",3809,11.68,GRACE-FO 2018-2026,-8.215,2.231,2022-08
+Kabul,"Naghlu: usable volume from full to empty for good, in the worst month",380,5.329,2002-2026,-3.211,0.3221,2012-01
+Kabul,"Naghlu: usable volume from full to empty for good, in the worst month",380,5.329,GRACE-FO 2018-2026,-6.956,1.138,2022-03

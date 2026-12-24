@@ -1,0 +1,25 @@
+grace,basin,grid_cells,independent_series,share_of_first_pct
+GSFC,Kabul,51,1.16,92.8
+GSFC,Panj-Amu,64,1.07,96.8
+GSFC,Northern,47,1.12,94.4
+GSFC,Harirud-Murghab,50,1.24,89.2
+GSFC,Helmand,160,1.27,88.2
+GSFC,All five basins,302,1.36,85.1
+CSR,Kabul,175,1.18,92
+CSR,Panj-Amu,210,1.21,90.8
+CSR,Northern,159,1.25,89.1
+CSR,Harirud-Murghab,159,1.42,83
+CSR,Helmand,574,1.49,81.2
+CSR,All five basins,1121,1.71,75.5
+JPL,Kabul,51,1.18,91.8
+JPL,Panj-Amu,64,1.17,92.1
+JPL,Northern,47,1.05,97.5
+JPL,Harirud-Murghab,50,1.34,85.2
+JPL,Helmand,160,1.26,88.5
+JPL,All five basins,302,1.5,80.6
+COST-G,Kabul,19,1.11,94.7
+COST-G,Panj-Amu,26,1.04,97.9
+COST-G,Northern,16,1.05,97.6
+COST-G,Harirud-Murghab,19,1.11,95
+COST-G,Helmand,49,1.21,90.8
+COST-G,All five basins,92,1.3,87.2

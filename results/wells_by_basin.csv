@@ -1,0 +1,16 @@
+basin,wells_in,wells,falling,fell_more_than_2_m,rose_more_than_2_m,median_fall_m,median_rate_m_yr,rate_quartile_1,rate_quartile_3,median_years
+Harirud-Murghab,all with five years or more,66,64,42,0,2.725,0.301,0.1337,0.4931,11
+Harirud-Murghab,"first reading in August to January, the half-year of the last reading",40,38,21,0,2.19,0.2975,0.1132,0.4617,5
+Harirud-Murghab,last reading from the portal (January to June 2023),64,57,38,1,2.615,0.2658,0.09767,0.4402,11
+Harirud-Murghab,record starts in 2005-2013,43,42,32,0,3.7,0.3,0.145,0.4638,12
+Harirud-Murghab,record starts in 2016-2017,22,21,9,0,1.525,0.305,0.138,0.5485,5
+Helmand,all with five years or more,34,33,32,0,7.525,1.338,0.605,3.006,5
+Helmand,"first reading in August to January, the half-year of the last reading",26,26,25,0,6.84,1.222,0.5215,2.074,5
+Helmand,last reading from the portal (January to June 2023),27,25,25,0,7.5,1.158,0.4994,2.025,5
+Helmand,record starts in 2005-2013,5,4,4,0,6.19,0.4127,0.29,0.9667,17
+Helmand,record starts in 2016-2017,29,29,28,0,7.85,1.57,0.716,3.38,5
+Northern,all with five years or more,67,61,51,2,4.5,0.5164,0.1762,0.8022,11
+Northern,"first reading in August to January, the half-year of the last reading",48,42,35,2,4.8,0.57,0.2053,0.8226,11
+Northern,last reading from the portal (January to June 2023),66,59,45,4,4.765,0.5184,0.114,0.7559,11
+Northern,record starts in 2005-2013,41,37,30,2,4.47,0.3111,0.14,0.6818,11
+Northern,record starts in 2016-2017,14,14,12,0,4.17,0.834,0.4775,1.247,5

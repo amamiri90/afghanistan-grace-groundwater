@@ -1,0 +1,7 @@
+basin,gwm_id,province,first,last,readings,level_first_year_m,level_last_year_m,bend,fall_before_m_yr,fall_after_m_yr
+Harirud-Murghab,60,Herat,2005-07-10,2023-03-12,204,6.336,18.45,2017.5,0.07832,1.958
+Harirud-Murghab,181,Herat,2009-07-20,2023-02-06,150,16.99,26.34,2015.6,0.11,1.284
+Harirud-Murghab,166,Badghis,2008-10-10,2023-02-20,148,14.72,24.18,2016.2,0.2324,1.417
+Northern,249,Jawzjan,2011-08-16,2023-01-07,122,22.45,30.84,2015.2,0.3697,0.9663
+Northern,243,Balkh,2011-08-08,2023-01-04,123,7.561,14.51,2021.1,0.3943,2.463
+Helmand,39,Kandahar,2005-03-26,2022-12-31,77,27.75,45.32,2017.2,0.5269,2.287

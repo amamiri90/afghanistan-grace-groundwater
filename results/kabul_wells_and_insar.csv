@@ -1,0 +1,13 @@
+check,value,unit,basis
+"USGS wells 2004-2013, Kabul city: median fall of the water table",0.3016,m/yr,17 wells
+"USGS wells 2004-2013, outside the city: median fall",-0.02957,m/yr,31 wells
+"Monthly r, those wells and Kabul-basin groundwater",0.4805,,"102 months, 23 of them independent, p = 0.02"
+   the same without the seasonal cycle,0.2007,,"102 months, 30 of them independent, p = 0.29"
+"Ministry wells 2013-2022, Kabul city: median total fall",21,m,91 wells over 281 km2
+"   as water, specific yield 7.5%",-0.6894,mm/yr over the Kabul basin,
+"   as water, specific yield 15%",-1.379,mm/yr over the Kabul basin,
+"InSAR 2015-2022, Kabul: land sinking 7 mm/yr or more",419,km2,46% of the basin observed
+"InSAR 2015-2022, Panj-Amu: land sinking 7 mm/yr or more",1461,km2,55% of the basin observed
+"InSAR 2015-2022, Northern: land sinking 7 mm/yr or more",323.2,km2,82% of the basin observed
+"InSAR 2015-2022, Harirud-Murghab: land sinking 7 mm/yr or more",2.44,km2,53% of the basin observed
+"InSAR 2015-2022, Helmand: land sinking 7 mm/yr or more",2324,km2,69% of the basin observed
