@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below, together with the original data providers named in data/SOURCES.txt."
+title: "Data and code for: Groundwater, glacier ice or dry soil? GRACE storage loss in Afghanistan's five river basins, 2002-2026"
+type: software
+authors:
+  - family-names: Amiri
+    given-names: Ali Muslim
+    orcid: "https://orcid.org/0009-0007-6280-8899"
+version: 1.0.0
+date-released: 2026-12-24
+doi: 10.5281/zenodo.25610029
+repository-code: "https://github.com/amamiri90/afghanistan-grace-groundwater"
+license: MIT
+keywords:
+  - GRACE
+  - GRACE-FO
+  - groundwater
+  - glaciers
+  - trend analysis
+  - Afghanistan
