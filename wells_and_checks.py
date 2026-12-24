@@ -38,7 +38,7 @@ import afghanistan_groundwater as afg
 
 B, M, whole = afg.BASINS, afg.MONTHS, "five_basins_km3_yr"
 MINUS = afg.MINUS
-SPECIFIC_YIELD = (0.037, 0.15)                             # lowest and highest value used in Afghanistan: Nazari et al. (2022), Nabizada and Koylu (2026)
+SPECIFIC_YIELD = (0.037, 0.15)                             # lowest and highest value used in Afghanistan: Nazari et al. (2023), Nabizada and Koylu (2026)
 WITH_WELLS = ["Harirud-Murghab", "Helmand", "Northern"]
 
 
@@ -98,7 +98,7 @@ def long_hydrographs(h):
         x, y = q["year"].values, q["depth_to_water_m"].values
         t0, before, after = one_bend(x, y)
         rows.append({"basin": b, "gwm_id": g, "province": q["province"].iloc[0], "first": q["date_approx"].min().date(), "last": q["date_approx"].max().date(), "readings": len(q),
-                     "level_first_year_m": y[x < x[0] + 1].mean(), "level_last_year_m": y[x > x[-1] - 1].mean(), "bend": t0, "fall_before_m_yr": before, "fall_after_m_yr": after})
+                     "level_first_year_m": y[x < x[0] + 1].mean(), "level_last_year_m": y[x > x[-1] - 1].mean(), "bend": f"{t0:.1f}", "fall_before_m_yr": before, "fall_after_m_yr": after})
     return save(pd.DataFrame(rows), "long_hydrographs.csv")
 
 
@@ -112,7 +112,7 @@ def from_2017_to_2018(h):
     return save(pd.DataFrame(rows).sort_values(["basin", "gwm_id"]), "wells_2017_to_2018.csv")
 
 
-def drop_between_missions(TW, SM, ICE, GW, members, area):
+def drop_between_missions(TW, SM, ICE, GW, tws, land, products, area):
     """First year of GRACE-FO minus last year of GRACE, over the calendar months that both years have; and the same measure for all other pairs of years."""
     def step(d, first, second):
         a, c = d.loc[first:pd.Period(first, "M") + 11].dropna(), d.loc[second:pd.Period(second, "M") + 11].dropna()
@@ -123,7 +123,11 @@ def drop_between_missions(TW, SM, ICE, GW, members, area):
     seen, gap = TW.notna(), ("2016-07", "2018-06")
     rows = [{"quantity": name, "years": "July 2016-June 2017 to June 2018-May 2019", **step(d.where(seen), *gap)}
             for name, d in (("total storage", TW), ("soil, snow and canopy", SM), ("glacier ice", ICE), ("groundwater", GW))]
-    single = pd.DataFrame([step(d, *gap) for d in members.values()])
+    for m, d in land.items():
+        rows += [{"quantity": f"soil, snow and canopy, {m}", "years": rows[0]["years"], **step(d.where(seen), *gap)},
+                 {"quantity": f"groundwater with {m}", "years": rows[0]["years"], **step(TW - d - ICE, *gap)}]
+    rows += [{"quantity": f"groundwater with GRACE from {p}", "years": rows[0]["years"], **step(tws[p] - SM - ICE, *gap)} for p in products]
+    single = pd.DataFrame([step(tws[p] - d - ICE, *gap) for p in products for d in land.values()])
     for label, value in (("groundwater, combination with the largest fall", single.min()), ("groundwater, combination with the smallest fall or a rise", single.max())):
         rows.append({"quantity": label, "years": rows[0]["years"], **value.to_dict()})
     print(f"\nCombinations with a fall between the missions, of {len(single)}: {(single[B + ['five_basins_km3']] < 0).sum().to_dict()}")
@@ -325,7 +329,7 @@ def main():
     bends, year_2018 = long_hydrographs(h), from_2017_to_2018(h)
     match = wells_against_grace(summary, by_basin)
     members = {(p, m): tws[p] - land[m] - ICE for p in products for m in land}
-    drop, by_year = drop_between_missions(TW, SM, ICE, GW, members, area)
+    drop, by_year = drop_between_missions(TW, SM, ICE, GW, tws, land, products, area)
 
     # ---- one change of slope at an unknown date, for the five basins together in km3
     national = lambda d: ((d[B] * area).sum(axis=1, min_count=len(B)) / 1e6).values
@@ -411,9 +415,9 @@ def main():
     # ---- figures and the table of basins
     afg.style()
     afg.save(fig_wells(h, GW, members), "Figure_6")
-    afg.save(fig_kabul(GW), "Figure_S1")
+    afg.save(fig_kabul(GW), "Figure_S2")
     rain, rain_mean = fig_rain()
-    afg.save(rain, "Figure_S2")
+    afg.save(rain, "Figure_S1")
     with plt.rc_context({"savefig.bbox": None, "savefig.dpi": 600}):
         afg.save(fig_abstract(geom, summary, budget), "Graphical_abstract")
     cells = pd.read_csv(afg.DATA / "glacier_mass_change_Gt_quarter_degree.csv")

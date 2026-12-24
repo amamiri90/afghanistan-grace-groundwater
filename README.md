@@ -2,7 +2,7 @@
 
 Data and code for the paper
 
-> Amiri, A.M. Groundwater, glacier ice or dry soil? GRACE storage loss in Afghanistan's five river basins, 2002-2026. Submitted to *Journal of Hydrology: Regional Studies*.
+> Amiri, A.M. Groundwater, glacier ice or dry soil? GRACE storage loss in Afghanistan's five river basins, 2002-2026. Manuscript prepared for *Journal of Hydrology: Regional Studies*.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610029.svg)](https://doi.org/10.5281/zenodo.25610029)
 
@@ -31,7 +31,7 @@ The scripts write to `results/`, which already holds the files of the paper. The
 | `earth_engine_basin_means.js` | Google Earth Engine script behind `data/afghanistan_basin_storage_gee.csv` |
 | `prepare/` | how the other input files were cut from the global data sets |
 | `data/` | input files, cut to Afghanistan; sources, licences and citations in `data/SOURCES.txt` |
-| `results/` | tables (CSV) and figures (PDF and PNG) |
+| `results/` | tables (CSV) and figures (PDF; the scripts also write PNG copies) |
 
 ## Where each table and figure of the paper comes from
 
@@ -42,20 +42,22 @@ The scripts write to `results/`, which already holds the files of the paper. The
 | Table 4, budget by period | `budget_by_period.csv`, `change_between_periods.csv` |
 | Table 5, one choice fixed at a time | `by_choice_before_and_after.csv`, `since_2018_by_land_model.csv`, `since_2018_by_grace_solution.csv` |
 | Table 6, wells against GRACE | `wells_by_basin.csv`, `wells_against_grace.csv`, `long_hydrographs.csv` |
-| Section 4.3, drop between the missions | `drop_between_the_missions.csv`, `wells_2017_to_2018.csv`, `storage_by_year.csv` |
-| Section 4.4, change of slope | `change_of_slope.csv` |
+| Section 4.4, drop between the missions | `drop_between_the_missions.csv`, `wells_2017_to_2018.csv`, `storage_by_year.csv` |
+| Section 4.5, change of slope | `change_of_slope.csv`, `change_of_slope_national.csv` |
 | Figures 1-6 | `Figure_1` to `Figure_6` |
 | Table S1, false alarms of the trend tests | `false_alarms_at_5pct.csv` |
 | Table S2, sensitivity | `sensitivity.csv` |
-| Table S3, change of slope | `change_of_slope.csv` |
+| Table S3, change of slope | `change_of_slope.csv`, `change_of_slope_national.csv` |
 | Tables S4 and S5, leakage and spatial support | `leakage_test.csv`, `spatial_support.csv` |
 | Table S6, rainfall | `rainfall_change_pct.csv` |
 | Table S7, soil depth of the Catchment model | `clsm_root_zone.csv` |
 | Table S8, surface water | `surface_water_bounds.csv` |
 | Table S9, permanent snow | `era5land_permanent_snow.csv`, `summer_snow.csv` |
 | Table S10, wells by season and start | `wells_by_basin.csv` |
-| Table S11, 2017 to 2018 | `drop_between_the_missions.csv`, `wells_2017_to_2018.csv` |
+| Table S11, drop between the missions | `drop_between_the_missions.csv` |
 | Table S12, storage by year | `storage_by_year.csv` |
+| Table S13, printed hydrographs | `wells_2017_to_2018.csv`, `long_hydrographs.csv` |
+| Figures S1 (rainfall) and S2 (Kabul wells) | `Figure_S1`, `Figure_S2` |
 | Kabul wells and InSAR | `kabul_wells_and_insar.csv` |
 | Monthly series behind all figures | `basin_series_mm.csv` |
 

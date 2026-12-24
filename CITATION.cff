@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these data or this code, please cite them as below, together with the original data providers named in data/SOURCES.txt."
 title: "Data and code for: Groundwater, glacier ice or dry soil? GRACE storage loss in Afghanistan's five river basins, 2002-2026"
-type: software
+type: dataset
 authors:
   - family-names: Amiri
     given-names: Ali Muslim

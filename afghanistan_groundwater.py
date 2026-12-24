@@ -661,7 +661,8 @@ SHAPE = {"GLDAS Noah": "o", "GLDAS VIC": "s", "GLDAS CLSM": "^", "FLDAS Noah": "
 
 def style():
     matplotlib.use("Agg")
-    plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7,
+    installed = {f.name for f in matplotlib.font_manager.fontManager.ttflist}
+    plt.rcParams.update({"font.family": [f for f in ("Arial", "Liberation Sans", "DejaVu Sans") if f in installed], "font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7,
                          "legend.fontsize": 7, "axes.spines.top": False, "axes.spines.right": False, "axes.titlelocation": "left",
                          "legend.frameon": False, "savefig.dpi": 500, "savefig.bbox": "tight", "pdf.fonttype": 42, "svg.fonttype": "none"})
 
